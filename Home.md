@@ -1,3 +1,3 @@
 # Welcome to the Cyberware wiki!
 
-Use the sidebar to the right to access information on parts of the mod, or view the [getting started guide](https://github.com/Flaxbeard/Cyberware/wiki/Getting-Started)!
+Use the sidebar to the right to access information on parts of the mod, or view the [Getting Started Guide] (https://github.com/Flaxbeard/Cyberware/wiki/Getting-Started) for a quick and complete introduction to the mod!
