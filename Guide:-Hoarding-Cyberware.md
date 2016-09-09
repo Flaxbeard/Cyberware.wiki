@@ -16,7 +16,7 @@ The Radio Kit is an early-game radio that can be placed in the world. It's craft
 
 ![Radio Kit Recipe](http://i.imgur.com/73fn6jN.png)
 
-The Radio Kit affects all mobs spawned in a 64-block radius horizontally, covering an impressive 4096 square blocks. It has a 10% chance to convert normal Zombie spawns inside this radius into Cyberzombie spawns. 50% of converted spawns will be Cyberzombie Brutes. You can turn off the Radio Kit by providing a redstone signal.
+The Radio Kit affects all mobs spawned in a 64-block radius horizontally, covering an impressive 3217 square blocks. It has a 10% chance to convert normal Zombie spawns inside this radius into Cyberzombie spawns. 50% of converted spawns will be Cyberzombie Brutes. You can turn off the Radio Kit by providing a redstone signal.
 
 ## Radio Beacon
 
@@ -34,4 +34,4 @@ The tower will then take the form of a model, at which point you can place the R
 
 ![Tower2](http://i.imgur.com/hw851vB.png)
 
-The Radio Beacon affects all mobs spawned in a 128-block radius horizontally, covering a massive 16384 square blocks. It has a 20% chance to convert normal Zombie spawns inside this radius into Cyberzombie spawns. 50% of converted spawns will be Cyberzombie Brutes. You can turn off the Radio Beacon by powering its base in the designated locations.
+The Radio Beacon affects all mobs spawned in a 128-block radius horizontally, covering a massive 12868 square blocks. It has a 20% chance to convert normal Zombie spawns inside this radius into Cyberzombie spawns. 50% of converted spawns will be Cyberzombie Brutes. You can turn off the Radio Beacon by powering its base in the designated locations.
