@@ -15,7 +15,7 @@ The next step to augment yourself is to find some Cyberware. Chances are, you've
 
 ![Cyberzombie](http://i.imgur.com/lUaBOvc.png)
 
-Once you've gotten a few pieces of Cyberware, decided what you want to install. Make sure you press **shift** to see more information about the piece of Cyberware. If you want to install Cyberware that consumes power, make sure you have another piece of Cyberware that generates it, like a **Cardiovascular Coupler**, **Solarskin**, or a **Metabolic Generator**.
+Once you've gotten a few pieces of Cyberware, decide what you want to install. Make sure you press **shift** to see more information about the piece of Cyberware. If you want to install Cyberware that consumes power, make sure you have another piece of Cyberware that generates it, like a **Cardiovascular Coupler**, **Solarskin**, or a **Metabolic Generator**.
 
 ## 3) Augmentation 101
 To start augmenting, right click your Robosurgeon to open the GUI. You'll be faced with a screen that looks like this:
@@ -23,9 +23,13 @@ To start augmenting, right click your Robosurgeon to open the GUI. You'll be fac
 ![Robosurgeon GUI Layout](http://i.imgur.com/fVrDUPV.png)
 
 It's a lot to take in at first, but let's go over what each part means.
+
 1) This is the index button. You can click this to see a list of what Cyberware you have installed, and information on what Cyberware you're adding or removing.
+
 2) This is the Tolerance bar. You have a finite amount of tolerance, which is lowered each time you add a piece of Cyberware. Thankfully, you can remove Cyberware to get this tolerance back, but make sure you don't let this bar reach 0 or you'll die when you perform the surgery.
+
 3) This is the flesh cross-section. You can click this to access the Muscle, Skin, and Bone slots.
+
 4) This is your body. Click on the Head, Torso, Legs, or Arms to access their slots.
 
 Click the appropriate body part to bring up another view, which should look similar to this:
